@@ -1,0 +1,57 @@
+{
+  "page": 1,
+  "ads": [
+    {
+      "id": "vitamins-ad-1",
+      "text": "Best vitamins of 2026",
+      "createdOn": "2025-03-01T12:00:00",
+      "seen_on": "2025-03-02",
+      "total_likes": 24531,
+      "actor": {
+        "userId": 100000000001,
+        "name": "Vitamins Co.",
+        "username": "vitamins_co",
+        "profilePicture": "https://example.com/pic1.jpg"
+      },
+      "snapshot": {
+        "likeNum": 1200,
+        "loveNum": 80,
+        "hahaNum": 4,
+        "wowNum": 12,
+        "sadNum": 1,
+        "angryNum": 2,
+        "commentsNum": 340,
+        "shareNum": 90
+      },
+      "mainAttachment": { "url": "https://example.com/vitamins-ad-1" }
+    },
+    {
+      "id": "vitamins-ad-2",
+      "text": "Premium vitamins",
+      "createdOn": "2025-02-15T08:00:00",
+      "seen_on": "2025-03-10",
+      "total_likes": 8420,
+      "actor": {
+        "userId": 100000000002,
+        "name": "Vitamins Studio",
+        "username": "vitamins_studio"
+      },
+      "snapshot": { "likeNum": 420, "commentsNum": 33, "shareNum": 12 },
+      "mainAttachment": { "url": "https://example.com/vitamins-ad-2" }
+    },
+    {
+      "id": "vitamins-ad-3",
+      "text": "Buy vitamins now",
+      "createdOn": "2025-02-20T09:30:00",
+      "seen_on": "2025-03-01",
+      "total_likes": 1180,
+      "actor": {
+        "userId": 100000000003,
+        "name": "Vitamins Direct",
+        "username": "vitamins_direct"
+      },
+      "snapshot": { "likeNum": 90, "commentsNum": 7 },
+      "mainAttachment": { "url": "https://example.com/vitamins-ad-3" }
+    }
+  ]
+}

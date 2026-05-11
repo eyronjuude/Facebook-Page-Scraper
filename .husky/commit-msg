@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Optional: enforce conventional commits via commitlint when installed.
+# TODO: enable when @commitlint/cli + config-conventional are added.
+exit 0

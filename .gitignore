@@ -1,0 +1,47 @@
+# dependencies
+/node_modules
+
+# testing
+/coverage
+/test-results
+/playwright-report
+/playwright/.cache
+
+# next.js
+/.next/
+/out/
+/build
+
+# misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# bun: keep bun.lock (text, committed); ignore the legacy binary form
+bun.lockb
+
+# debug
+bun-debug.log*
+
+# env files (KEEP .env.example)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea
+
+# drizzle
+/drizzle/meta/_journal.json.bak
+
+# logs
+*.log

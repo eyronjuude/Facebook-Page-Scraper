@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/specification/main/schema/mcp.schema.json",
+  "_note": "Project-local MCP server config. Credentials must come from env, never committed. Enable any of these by uncommenting and exporting the env vars.",
+  "mcpServers": {
+    "_github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}" },
+      "_disabled": "rename key to `github` to enable"
+    },
+    "_neon": {
+      "command": "npx",
+      "args": ["-y", "@neondatabase/mcp-server-neon"],
+      "env": { "NEON_API_KEY": "${NEON_API_KEY}" },
+      "_disabled": "rename to `neon` to enable; TODO verify package name"
+    },
+    "_trello": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-trello"],
+      "env": {
+        "TRELLO_API_KEY": "${TRELLO_API_KEY}",
+        "TRELLO_TOKEN": "${TRELLO_TOKEN}"
+      },
+      "_disabled": "rename to `trello` to enable; TODO verify package name"
+    },
+    "_vercel": {
+      "command": "npx",
+      "args": ["-y", "@vercel/mcp-server"],
+      "env": { "VERCEL_TOKEN": "${VERCEL_TOKEN}" },
+      "_disabled": "rename to `vercel` to enable; TODO verify package name"
+    }
+  }
+}

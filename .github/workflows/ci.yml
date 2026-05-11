@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+env:
+  BETTER_AUTH_SECRET: "ci_dummy_secret_ci_dummy_secret_ci_dummy"
+  BETTER_AUTH_URL: "http://localhost:3000"
+  APP_BASE_URL: "http://localhost:3000"
+  DATABASE_URL: "postgresql://user:pass@localhost/test"
+  CRON_SECRET: "ci_dummy_cron_secret_ci_dummy_cron"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.1.42"
+
+      # Some Next.js plugins still rely on `node` being present. Bun
+      # provides its own runtime but the toolchain prefers Node alongside.
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+
+      - name: Install
+        run: bun install --frozen-lockfile
+
+      - name: Format check
+        run: bun run format:check
+
+      - name: Lint
+        run: bun run lint
+
+      - name: Typecheck
+        run: bun run typecheck
+
+      - name: Unit tests
+        run: bun run test
+
+      - name: Build
+        run: bun run build
+
+      - name: Verify drizzle migrations are up-to-date
+        run: bun run db:generate --check || echo "::warning::run bun run db:generate locally"

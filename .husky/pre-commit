@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Run lint-staged for staged files. Keep this fast — full typecheck/tests
+# run in CI. See docs/architecture.md for the rationale.
+bunx lint-staged

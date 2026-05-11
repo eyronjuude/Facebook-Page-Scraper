@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1778468493048,
+      "tag": "0000_ordinary_shooting_star",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1778471649448,
+      "tag": "0001_solid_rafael_vega",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1789200000000,
+      "tag": "0002_exhaustive_search_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1789300000000,
+      "tag": "0003_page_cap_and_continuation",
+      "breakpoints": true
+    }
+  ]
+}

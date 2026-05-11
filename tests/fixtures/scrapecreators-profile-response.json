@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "pageId": "100000000001",
+  "name": "Vitamins Co.",
+  "url": "https://www.facebook.com/100000000001",
+  "likes": 12345,
+  "followers": 13000,
+  "creationDate": "November 25, 2022",
+  "category": "Brand",
+  "adLibrary": { "pageId": "987654321" }
+}
